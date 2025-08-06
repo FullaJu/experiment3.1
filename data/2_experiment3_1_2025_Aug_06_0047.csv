@@ -1,0 +1,3 @@
+﻿instru_text.started,instru_text.stopped,instru_key_resp.keys,instru_key_resp.rt,instru_key_resp.started,instru_key_resp.stopped,instru2_text.started,instru2_text.stopped,instru2_key_resp.keys,instru2_key_resp.rt,instru2_key_resp.started,instru2_key_resp.stopped,编号*,session,date,expName,psychopyVersion,frameRate,trials_file,
+85.12053150000065,None,space,55.29806209999879,85.12053150000065,None,,,,,,,2,001,2025_Aug_06_0047,experiment3_1,2021.2.3,240.59455726673156,data\temp_trials_2.csv,
+,,,,,,140.4376747999995,None,space,163.51781830000255,140.4376747999995,None,2,001,2025_Aug_06_0047,experiment3_1,2021.2.3,240.59455726673156,data\temp_trials_2.csv,
